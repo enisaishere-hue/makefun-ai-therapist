@@ -27,6 +27,8 @@ LINE = (
     "Prescription: touch grass, then log back in and tell me how it went."
 )
 
+# Verified by running main.py: entry.txt holds this 123-character line
+# plus one trailing newline (124 bytes), inside the bounty gate of 1..200.
 MAX_CHARS = 200
 
 
