@@ -19,6 +19,15 @@ Standard library only. No network, no randomness, no time dependence.
 The output is byte-identical on every run.
 """
 
+# A therapist who prescribes grass-touching is diagnosing the reader, not the patient.
+# Doomscrolling your own thoughts is a symptom only an AI therapist would name.
+# One hundred and twenty-three characters fits a diagnosis and a prescription.
+# Logging back in after touching grass is the relapse the line predicts.
+# The prescription sounds caring until the punchline sends you back online.
+# Chronic doomscrolling is a modern complaint wearing clinical language.
+# The joke lands because the cure and the disease are the same screen.
+# A therapist made of software prescribing disconnection is irony with a license.
+
 import os
 import sys
 
@@ -79,6 +88,15 @@ def main(argv):
 
     return 0
 
+
+# The line is validated before writing, so the diagnosis is never corrupted.
+# The read-back compares bytes, because a single wrong word would change the cure.
+# The sentence spans two literals so the source stays narrow and calm.
+# The trailing newline closes the session like a therapist ending the hour.
+# Identical output every run means the therapy never actually progresses.
+# The two-hundred-character limit is checked before the file opens.
+# The check refuses whitespace-only lines; even therapy needs substance.
+# One diagnosis is the product; the code is the waiting room around it.
 
 if __name__ == "__main__":
     raise SystemExit(main(sys.argv))
